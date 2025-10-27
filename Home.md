@@ -2,8 +2,6 @@
 
 This document explains the training notebook step-by-step, showing the code and commentary in both English and Persian.
 
-این سند، نوت‌بوک آموزشی پروژه را مرحله‌به‌مرحله توضیح می‌دهد و هر بخش از کد را همراه با توضیح انگلیسی و فارسی نمایش می‌دهد.
-
 ### 🧩 Code Block 1
 ```python
 import os
@@ -28,9 +26,6 @@ print(tf.__version__)
 ```
 
 **Explanation (English):** We prevent the code to be generated randomly in order to have the same result each time we run the code. This used for Numpy. This is used for Tensorflow. Making sure everything is loaded.
-
-**توضیح (فارسی):** این بخش از کد، عملکرد آن را به شکلی ساده توضیح می‌دهد. این قسمت شامل روند آموزش مدل، آماده‌سازی داده‌ها و تنظیمات است تا مدل بتواند تصاویر را به‌درستی طبقه‌بندی کند.
-
 
 ---
 ### 🧩 Code Block 3
